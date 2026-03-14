@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nokia Snake</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main class="device">
+        <header class="hud">
+            <h1>Nokia Snake Game</h1>
+            <div class="stats">
+                <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+                <div class="stat"><span>High</span><strong id="highScore">0</strong></div>
+                <div class="stat"><span>Level</span><strong id="levelLabel">1</strong></div>
+                <div class="stat"><span>Size</span><strong id="sizeLabel">M</strong></div>
+            </div>
+            <div class="setup">
+                <label>Level
+                    <select id="levelSelect">
+                        <option value="1">1 - Easy</option>
+                        <option value="2">2 - Lines</option>
+                        <option value="3">3 - Columns</option>
+                        <option value="4">4 - Box</option>
+                        <option value="5">5 - Maze</option>
+                        <option value="6">6 - Cross</option>
+                        <option value="7">7 - Zigzag</option>
+                        <option value="8">8 - Pillars</option>
+                        <option value="9">9 - Double Box</option>
+                        <option value="10">10 - Chaos</option>
+                    </select>
+                </label>
+                <label>Snake Size
+                    <select id="sizeSelect">
+                        <option value="small">Small</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="large">Large</option>
+                    </select>
+                </label>
+                <button type="button" id="applyBtn">New Game</button>
+            </div>
+        </header>
+
+        <section class="screen-wrap">
+            <canvas id="game" width="720" height="720" aria-label="Nokia snake game board"></canvas>
+            <div class="overlay" id="overlay">
+                <h2 id="overlayTitle">Classic Snake</h2>
+                <p id="overlayMessage">Choose level and size then press Start.</p>
+                <button type="button" id="restartBtn">Start</button>
+            </div>
+        </section>
+
+        <footer class="controls">
+            <p>Move: Arrow Keys or WASD</p>
+            <p>Pause: Space</p>
+            <p>Restart: R</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
